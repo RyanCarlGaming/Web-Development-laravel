@@ -4,9 +4,12 @@ use App\Http\Controllers\CalculateController;
 use App\Http\Controllers\Pages;
 use App\Http\Controllers\Users;
 use Illuminate\Support\Facades\Route;
+use Illuminate\Support\Facades\DB;
+
 
 Route::get('/', function() {
-    return view('user.create');
+    $statuses = DB::table('web_dev.statuses') -> get();
+    return view('user.create', compact('statuses'));
 })->name('MainPage');
 
 

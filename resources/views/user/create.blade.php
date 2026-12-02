@@ -66,6 +66,23 @@
                 <input type="date" name="birth_date" class="form-control" placeholder="">
 
                 <br>
+
+                <div class="dropdown">
+                    <Label for="exampleStatus">
+                        Status 
+                    </Label>
+                    <select class="form-select" name="status" aria-label="Default select example">
+                        <option selected></option>
+                        @foreach($statuses as $status)
+                            <option value="{{$status -> id}}">{{$status -> display_name}}</option>
+
+
+                        @endforeach
+                    </select>
+                </div>
+
+                <br>
+
                 <button class="btn btn-outline-secondary" type="submit" id="button-addon1" style="color:blue"><i class="bi bi-discord"></i> Submit</button>
 
             </form>
