@@ -1,4 +1,4 @@
-FROM php:8.5-fpm-alpine
+FROM php:8.4-fpm-alpine
 
 # Install system dependencies & extensions
 RUN apk add --no-cache nginx supervisor postgresql-dev \
