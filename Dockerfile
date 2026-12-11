@@ -14,7 +14,7 @@ COPY . .
 
 # Install composer dependencies
 COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
-RUN composer install --no-dev --optimize-autoloader
+RUN composer install --no-dev --optimize-autoloader && php artisan route:clear
 
 # Run asset building inside the web directory
 RUN npm install
