@@ -2,7 +2,7 @@ FROM php:8.2-fpm-alpine
 
 # Install system dependencies & extensions
 RUN apk add --no-cache nginx supervisor \
-    && docker-php-ext-install pdo_mysql pdo_pgsql bcmath OPcache
+    && docker-php-ext-install pdo_mysql pdo_pgsql bcmath opcache
 
 # Configure Nginx & Supervisor
 COPY ./docker/nginx.conf /etc/nginx/nginx.conf
