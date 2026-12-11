@@ -1,7 +1,7 @@
 FROM php:8.2-fpm-alpine
 
 # Install system dependencies & extensions
-RUN apk add --no-cache nginx supervisor \
+RUN apk add --no-cache nginx supervisor postgresql-dev \
     && docker-php-ext-install pdo_mysql pdo_pgsql bcmath opcache
 
 # Configure Nginx & Supervisor
