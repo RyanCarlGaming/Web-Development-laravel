@@ -41,11 +41,11 @@ Route::group(['prefix' => 'user2'], function(){
 
 Route::get('user/edit/{id}/{name}', [Pages::class, 'Edit']);
 
-Route::fallback(function() {
+/*Route::fallback(function() {
 
     return redirect() -> Route('MainPage');
 
-});
+});*/
 
 
 /* Route::fallback(function(){
